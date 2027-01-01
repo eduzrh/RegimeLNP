@@ -365,24 +365,6 @@ Responses targeted within 2-3 business days.
 
 ---
 
-## 📑 Citation
-
-If you find this work helpful for your research or applications, we would appreciate it if you could cite the following paper:
-
-```bibtex
-@article{zhao2026regimelnp,
-  title   = {RegimeLNP: Lipid Nanoparticle Delivery Extrapolation Prediction via
-             Functional-Unit and Latent Regime Modeling},
-  author  = {Zhao, Runhao and Xiong, Jinze and Zhang, Yinghan and Luo, Tianli and
-             Yao, Hualiang and Wang, Xin and Zeng, Weixin and Tang, Jiuyang and Zhao, Xiang},
-  journal = {Engineering},
-  year    = {2026},
-  note    = {Manuscript under review}
-}
-```
-
----
-
 ## 🔗 References
 
 - [AGILE platform: a deep learning powered approach to accelerate LNP development for mRNA delivery](https://doi.org/10.1038/s41467-024-50619-z).
