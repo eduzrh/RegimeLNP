@@ -29,8 +29,7 @@
   <a href="#-使用说明"><b>📖 使用说明</b></a> |
   <a href="#-可复现性"><b>🔬 可复现性</b></a> |
   <a href="#-许可证"><b>📜 许可证</b></a> |
-  <a href="#-联系方式"><b>📬 联系方式</b></a> |
-  <a href="#-引用"><b>📑 引用</b></a>
+  <a href="#-联系方式"><b>📬 联系方式</b></a>
 </p>
 
 ---
@@ -362,24 +361,6 @@ python scripts/evaluation/compute_main_tables.py
 - **GitHub Issues**：对于技术问题，请在 [GitHub 仓库](https://github.com/eduzrh/RegimeLNP/issues) 中创建 Issue。标签：`bug`、`enhancement`、`question`。
 
 目标在 2-3 个工作日内回复。
-
----
-
-## 📑 引用
-
-如果本工作对您的研究或应用有所帮助，欢迎在相关工作中引用以下论文：
-
-```bibtex
-@article{zhao2026regimelnp,
-  title   = {RegimeLNP: Lipid Nanoparticle Delivery Extrapolation Prediction via
-             Functional-Unit and Latent Regime Modeling},
-  author  = {Zhao, Runhao and Xiong, Jinze and Zhang, Yinghan and Luo, Tianli and
-             Yao, Hualiang and Wang, Xin and Zeng, Weixin and Tang, Jiuyang and Zhao, Xiang},
-  journal = {Engineering},
-  year    = {2026},
-  note    = {Manuscript under review}
-}
-```
 
 ---
 
