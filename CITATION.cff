@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use RegimeLNP code or data, please cite the manuscript below."
+title: "RegimeLNP: Lipid Nanoparticle Delivery Extrapolation Prediction via Functional-Unit and Latent Regime Modeling"
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Runhao
+  - family-names: Xiong
+    given-names: Jinze
+  - family-names: Zhang
+    given-names: Yinghan
+  - family-names: Luo
+    given-names: Tianli
+  - family-names: Yao
+    given-names: Hualiang
+  - family-names: Wang
+    given-names: Xin
+  - family-names: Zeng
+    given-names: Weixin
+  - family-names: Tang
+    given-names: Jiuyang
+  - family-names: Zhao
+    given-names: Xiang
+year: 2026
+journal: Engineering
+note: "Manuscript under review"
+license: MIT
+repository-code: "https://github.com/eduzrh/RegimeLNP"
+keywords:
+  - lipid nanoparticles
+  - drug delivery
+  - delivery extrapolation prediction
+  - functional-unit encoding
+  - latent regime modeling
+  - out-of-distribution generalization

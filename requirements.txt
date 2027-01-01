@@ -1,0 +1,20 @@
+# Core runtime (data loading, metrics, RegimeLNP neural model)
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+torch>=2.1
+rdkit>=2023.9
+pyarrow>=14.0
+tqdm>=4.65
+pyyaml>=6.0
+
+# Paper experiments: expert bank, tables and figures
+matplotlib>=3.8
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2
+
+# Feature builders (Mordred descriptors, ChemBERTa/MoLFormer embeddings)
+mordredcommunity>=2.0
+transformers>=4.40
