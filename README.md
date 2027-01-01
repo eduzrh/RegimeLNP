@@ -29,8 +29,7 @@
   <a href="#-usage"><b>📖 Usage</b></a> |
   <a href="#-reproducibility"><b>🔬 Reproducibility</b></a> |
   <a href="#-license"><b>📜 License</b></a> |
-  <a href="#-contact"><b>📬 Contact</b></a> |
-  <a href="#-citation"><b>📑 Citation</b></a>
+  <a href="#-contact"><b>📬 Contact</b></a> 
 </p>
 
 ---
