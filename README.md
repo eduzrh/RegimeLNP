@@ -21,7 +21,6 @@
 </div>
 
 <p align="center">
-  <a href="#-introduction"><b>📰 Introduction</b></a> |
   <a href="#architecture"><b>🏗️ Architecture</b></a> |
   <a href="#installation"><b>⚙️ Installation</b></a> |
   <a href="#-quick-start"><b>🚀 Quick Start</b></a> <br>
@@ -42,13 +41,7 @@
 
 > **Before running:** Install the dependencies with `pip install -r requirements.txt` (and `pip install -e .`). The processed datasets and compact model-ready cache are already included under `data/` and `cache_regime/`.
 
----
 
-## 📰 Introduction
-
-**RegimeLNP** addresses **LNP delivery extrapolation prediction (LNP-DEP)**: ranking candidate formulations within comparable assay groups when an amine headgroup, an ionizable lipid scaffold, or an entire study is held out from training. Existing LNP delivery prediction models mainly succeed at interpolation when candidates resemble training formulations, and become unreliable when extrapolating to unseen lipid structures or external studies. Two core challenges hinder LNP-DEP: ionizable lipids tend to cluster by source study across different reaction families, causing models built on local substructures to infer the source study rather than delivery activity; and structure-activity patterns vary across formulation families and can reverse across biological contexts, while studies report activity on different scales without mechanism labels.
-
-To enable systematic evaluation of LNP-DEP, we establish **five extrapolation protocols** on two public benchmarks, **LNPDB** and **AGILE**, covering unseen amine headgroups, unseen lipid scaffolds, different cell lines, and held-out studies. We propose **RegimeLNP**, a three-stage framework that treats LNP-DEP as regime-aware functional-unit ranking rather than local fingerprint matching and global scoring. Across all five protocols, RegimeLNP consistently achieves state-of-the-art performance, improving top-10% hit rate by up to **80.4%** over the strongest baseline under strict headgroup holdout and **41.8%** under leave-one-study-out evaluation.
 
 ---
 
